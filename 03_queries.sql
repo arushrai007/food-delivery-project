@@ -1,4 +1,4 @@
--- Analysis queries (SQLite)
+-- Analysis queries 
 
 -- Q1. List all customers from Delhi  [WHERE]
 SELECT name, signup_date
