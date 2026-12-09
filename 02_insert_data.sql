@@ -1,4 +1,4 @@
--- Sample (synthetic) data
+
 BEGIN;
 INSERT INTO customers VALUES (1, 'Ananya Mehta', 'Mumbai', '2025-05-29');
 INSERT INTO customers VALUES (2, 'Aarav Kapoor', 'Delhi', '2025-04-30');
